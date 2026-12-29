@@ -1,0 +1,23 @@
+{
+  "name": "MagixBunnyStream",
+  "version": "1.0.0",
+  "description": "Gestionnaire de vidéos Bunny Stream publiques et privées multimodules avec URL signées.",
+  "author": "Gerits Aurelien (Magix CMS)",
+  "type": "hybrid",
+  "has_config": true,
+  "core_targets": {
+    "home": 0,
+    "pages": 0,
+    "news": 0,
+    "catalog": 0,
+    "category": 0,
+    "product": 1,
+    "about": 0
+  },
+  "default_hooks": [
+    "displayProductExtraContent",
+    "displayProductPrivateVideos",
+    "displayPageBottom",
+    "displayNewsBottom"
+  ]
+}
