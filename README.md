@@ -6,6 +6,8 @@ MagixBunnyStream est un gestionnaire de vidéos avancé de type **hybride** pour
 
 Il intègre une gestion fine de la visibilité et une signature cryptographique **SHA-256 à expiration** (*Embed View Token Authentication*) permettant de vendre des contenus vidéo exclusifs (formations, tutoriels, replays) via `Magixcartpay` et `Magixaccount`.
 
+<img width="1100" height="614" alt="MagixBunnyStream" src="https://github.com/user-attachments/assets/1342b43b-b421-4420-bf67-e5f3020425b7" />
+
 ## 🚀 Fonctionnalités principales
 
 * **Upload Direct API Bunny Stream (Streaming Disque cURL)** : Téléversement depuis le back-office avec barre de progression en temps réel (`MagixForms.js`), création automatique de la vidéo distante, transfert binaire direct depuis le disque (sans saturer la RAM PHP), suppression automatique du fichier temporaire local et nettoyage automatique du GUID distant en cas d'erreur.
